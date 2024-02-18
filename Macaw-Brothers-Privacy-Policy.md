@@ -1,17 +1,19 @@
 Macaw Brothers Privacy Policy
-Last Updated: [13/2/24]
+Last Updated: [18/2/24]
+
+Updated Privacy Policy for Macaw Brothers
 
 Welcome to Macaw Brothers! This Privacy Policy is designed to inform you about how we collect, use, and protect your information when you use our game. By playing Macaw Brothers, you agree to the terms outlined in this policy.
 
 Information We Collect
 
-Advertisements: Macaw Brothers may display third-party advertisements to enhance your gaming experience. These ads may be delivered by ad networks, which may collect information about your device, including but not limited to, the type of device, operating system, and in-game activities. However, no personal data, pictures, voice recordings, or files on your device will be accessed or used by Macaw Brothers.
+Advertisements: Macaw Brothers may display third-party advertisements from AdMob to enhance your gaming experience. These ads may be delivered by AdMob, which may collect information about your device, including but not limited to, the type of device, operating system, and in-game activities. However, no personal data, pictures, voice recordings, or files on your device will be accessed or used by Macaw Brothers.
 
 Digital Products: In-app purchases and digital products may be offered within Macaw Brothers. The payment transactions are processed by third-party payment processors, and we do not store any payment information on our servers. Your transaction details are handled securely by the respective payment processors.
 
 Use of Information
 
-We collect non-personal information for the sole purpose of optimizing your gaming experience, including delivering relevant advertisements and processing in-app purchases. We do not use any personal data, pictures, voice recordings, or files stored on your device.
+We collect non-personal information for the sole purpose of optimizing your gaming experience, including delivering relevant advertisements from AdMob and processing in-app purchases. We do not use any personal data, pictures, voice recordings, or files stored on your device.
 
 Data Security
 
