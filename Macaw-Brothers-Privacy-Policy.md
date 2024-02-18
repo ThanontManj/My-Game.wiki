@@ -1,8 +1,6 @@
 Macaw Brothers Privacy Policy
 Last Updated: [18/2/24]
 
-Updated Privacy Policy for Macaw Brothers
-
 Welcome to Macaw Brothers! This Privacy Policy is designed to inform you about how we collect, use, and protect your information when you use our game. By playing Macaw Brothers, you agree to the terms outlined in this policy.
 
 Information We Collect
@@ -21,7 +19,7 @@ The security of your information is crucial to us. We implement industry-standar
 
 Children's Privacy
 
-Macaw Brothers is intended for a general audience and does not knowingly collect any personal information from children under the age of 13. If you believe that we may have inadvertently collected such information, please contact us immediately so that we can take appropriate action.
+Macaw Brothers is intended for a general audience and does not knowingly collect any personal information from users. If you believe that we may have inadvertently collected such information, please contact us immediately so that we can take appropriate action.
 
 Changes to this Privacy Policy
 
@@ -37,3 +35,6 @@ Thank you for playing Macaw Brothers!
 
 
 
+Message ChatGPT…
+
+ChatGPT can make mistakes. Consider checking important information.
